@@ -1,0 +1,7 @@
+jobs:
+  daily_sync:
+    description: Refresh daily market data and index membership.
+  weekly_research:
+    description: Recompute factors and refresh weekly backtests.
+  monthly_factor_review:
+    description: Review factor health and update factor status.

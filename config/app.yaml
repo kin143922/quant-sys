@@ -1,0 +1,11 @@
+project_name: quant-sys
+environment: local
+default_provider: demo
+storage:
+  active_format: parquet
+  query_engine: duckdb
+  parquet_compression: zstd
+paths:
+  data_dir: data
+  reports_dir: reports
+  logs_dir: logs

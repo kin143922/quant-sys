@@ -1,0 +1,24 @@
+preset: core
+selection_thresholds:
+  min_rank_ic: 0.01
+  min_coverage: 0.8
+  max_correlation: 0.9
+core_factors:
+  - name: momentum_20d
+    weight: 0.30
+    enabled: true
+  - name: reversal_5d
+    weight: 0.15
+    enabled: true
+  - name: volatility_20d
+    weight: -0.10
+    enabled: true
+  - name: turnover_20d
+    weight: 0.10
+    enabled: true
+  - name: value_pb
+    weight: -0.15
+    enabled: true
+  - name: quality_roe
+    weight: 0.20
+    enabled: true
